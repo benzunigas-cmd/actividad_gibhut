@@ -41,3 +41,5 @@ while True:
                 print(f"Resultado: {num1} / {num2} = {resultado}")
     else:
         print("Opción no válida. Por favor, intenta de nuevo.")
+    
+print("MEOOOO CORTEEEE")
